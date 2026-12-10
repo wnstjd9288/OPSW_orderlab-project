@@ -9,4 +9,3 @@ def sample_csv(tmp_path):
         encoding="utf-8",
     )
     return path
-
