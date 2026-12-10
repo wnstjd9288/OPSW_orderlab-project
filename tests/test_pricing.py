@@ -25,6 +25,7 @@ def test_discount_over_100():
     with pytest.raises(ValueError, match="invalid discount"):
         final_total(10_000, 2, 101)
 
+
 @pytest.mark.parametrize(
     "price, qty, discount, expected",
     [
